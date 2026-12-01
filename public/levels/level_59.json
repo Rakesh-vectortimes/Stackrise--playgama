@@ -1,0 +1,13 @@
+{
+  "id": 59,
+  "name": "Orbit Crown",
+  "goal": {
+    "type": "height",
+    "target": 49
+  },
+  "stars": [
+    0,
+    14,
+    26
+  ]
+}

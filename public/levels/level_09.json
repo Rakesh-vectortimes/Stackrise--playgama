@@ -1,0 +1,16 @@
+{
+  "id": 9,
+  "name": "Breeze Cut",
+  "goal": {
+    "type": "height",
+    "target": 12
+  },
+  "stars": [
+    0,
+    3,
+    7
+  ],
+  "modifiers": {
+    "wind": 0.28
+  }
+}

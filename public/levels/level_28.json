@@ -1,0 +1,13 @@
+{
+  "id": 28,
+  "name": "Score Chase",
+  "goal": {
+    "type": "score",
+    "target": 40
+  },
+  "stars": [
+    40,
+    55,
+    70
+  ]
+}

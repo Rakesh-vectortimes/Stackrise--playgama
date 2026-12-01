@@ -1,0 +1,13 @@
+{
+  "id": 38,
+  "name": "Silver Comb",
+  "goal": {
+    "type": "combo",
+    "target": 8
+  },
+  "stars": [
+    8,
+    10,
+    12
+  ]
+}

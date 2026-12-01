@@ -1,0 +1,13 @@
+{
+  "id": 11,
+  "name": "Coral Stack",
+  "goal": {
+    "type": "height",
+    "target": 15
+  },
+  "stars": [
+    0,
+    4,
+    8
+  ]
+}

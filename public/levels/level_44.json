@@ -1,0 +1,16 @@
+{
+  "id": 44,
+  "name": "Shard Ladder",
+  "goal": {
+    "type": "height",
+    "target": 38
+  },
+  "stars": [
+    0,
+    11,
+    20
+  ],
+  "modifiers": {
+    "wind": 0.14
+  }
+}

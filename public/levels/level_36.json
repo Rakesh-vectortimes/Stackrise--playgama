@@ -1,0 +1,16 @@
+{
+  "id": 36,
+  "name": "Nebula Notch",
+  "goal": {
+    "type": "height",
+    "target": 33
+  },
+  "stars": [
+    0,
+    9,
+    18
+  ],
+  "modifiers": {
+    "wind": 0.12000000000000001
+  }
+}

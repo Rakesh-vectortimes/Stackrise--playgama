@@ -1,0 +1,16 @@
+{
+  "id": 22,
+  "name": "Moving Pier",
+  "goal": {
+    "type": "height",
+    "target": 15
+  },
+  "stars": [
+    0,
+    4,
+    8
+  ],
+  "modifiers": {
+    "movingBase": true
+  }
+}

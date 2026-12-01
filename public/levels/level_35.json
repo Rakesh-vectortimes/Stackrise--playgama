@@ -1,0 +1,13 @@
+{
+  "id": 35,
+  "name": "Quiet 25",
+  "goal": {
+    "type": "height",
+    "target": 32
+  },
+  "stars": [
+    0,
+    9,
+    17
+  ]
+}

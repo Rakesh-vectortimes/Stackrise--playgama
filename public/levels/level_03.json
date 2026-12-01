@@ -1,0 +1,13 @@
+{
+  "id": 3,
+  "name": "Cloud Step",
+  "goal": {
+    "type": "height",
+    "target": 8
+  },
+  "stars": [
+    0,
+    3,
+    5
+  ]
+}

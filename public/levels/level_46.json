@@ -1,0 +1,13 @@
+{
+  "id": 46,
+  "name": "Void Warmup",
+  "goal": {
+    "type": "height",
+    "target": 40
+  },
+  "stars": [
+    0,
+    12,
+    22
+  ]
+}

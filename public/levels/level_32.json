@@ -1,0 +1,16 @@
+{
+  "id": 32,
+  "name": "Thin Horizon",
+  "goal": {
+    "type": "height",
+    "target": 18
+  },
+  "stars": [
+    0,
+    4,
+    8
+  ],
+  "modifiers": {
+    "startSize": 0.45
+  }
+}

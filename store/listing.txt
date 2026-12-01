@@ -1,0 +1,22 @@
+Title: Stackrise: Sky Tower
+
+Short description (under 150 characters):
+Stack glowing glass slabs into a sky tower — from floating isle to sunset, night, and space. Perfect drops grow your combo.
+
+Full description:
+Stackrise: Sky Tower is an original stacking arcade game. Slide luminous glass slabs above your tower and tap to drop. Overhangs slice away; miss completely and the tower falls. Nail a perfect drop for a chime, a ring pulse, and combo growth — string five perfects and your slab grows back.
+
+Climb through a living sky: floating island, sunset clouds, dusk, starry night, then open space. Chase Endless high scores, clear 60 Sky Levels with wind and moving-base twists, or take on the seeded Daily Tower. Earn sky shards to unlock block skins and sky themes.
+
+Built for Playgama with Bridge ads, cloud-friendly saves, and instant restarts.
+
+How to play:
+1. Watch the glowing slab slide above the tower.
+2. Tap / click / press Space to drop it.
+3. Keep the overlapping piece; overhangs fall away.
+4. Line up perfects for combos and bonus score.
+5. Survive as high as you can — or finish Sky Level goals.
+
+Category: Arcade
+
+Tags: stacking, arcade, casual, endless, sky, tower, perfect, combo, levels, daily

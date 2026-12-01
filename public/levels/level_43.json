@@ -1,0 +1,13 @@
+{
+  "id": 43,
+  "name": "Double Gale",
+  "goal": {
+    "type": "height",
+    "target": 38
+  },
+  "stars": [
+    0,
+    11,
+    20
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 2,
+  "name": "First Lift",
+  "goal": {
+    "type": "height",
+    "target": 7
+  },
+  "stars": [
+    0,
+    2,
+    4
+  ]
+}

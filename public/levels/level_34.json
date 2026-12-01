@@ -1,0 +1,13 @@
+{
+  "id": 34,
+  "name": "Orbit Edge",
+  "goal": {
+    "type": "height",
+    "target": 31
+  },
+  "stars": [
+    0,
+    9,
+    17
+  ]
+}

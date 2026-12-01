@@ -1,0 +1,16 @@
+{
+  "id": 42,
+  "name": "Frost Pane",
+  "goal": {
+    "type": "height",
+    "target": 20
+  },
+  "stars": [
+    0,
+    3,
+    7
+  ],
+  "modifiers": {
+    "wind": 0.2
+  }
+}

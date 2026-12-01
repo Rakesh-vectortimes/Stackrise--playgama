@@ -1,0 +1,16 @@
+{
+  "id": 26,
+  "name": "Gale Practice",
+  "goal": {
+    "type": "height",
+    "target": 16
+  },
+  "stars": [
+    0,
+    3,
+    7
+  ],
+  "modifiers": {
+    "wind": 0.16
+  }
+}

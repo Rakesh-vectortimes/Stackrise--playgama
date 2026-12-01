@@ -1,0 +1,16 @@
+{
+  "id": 51,
+  "name": "Ion Needle",
+  "goal": {
+    "type": "perfects",
+    "target": 9
+  },
+  "stars": [
+    9,
+    11,
+    14
+  ],
+  "modifiers": {
+    "wind": 0.18
+  }
+}

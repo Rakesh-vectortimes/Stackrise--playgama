@@ -1,0 +1,13 @@
+{
+  "id": 50,
+  "name": "Summit 40",
+  "goal": {
+    "type": "height",
+    "target": 35
+  },
+  "stars": [
+    0,
+    12,
+    21
+  ]
+}

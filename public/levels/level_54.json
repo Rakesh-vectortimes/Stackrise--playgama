@@ -1,0 +1,16 @@
+{
+  "id": 54,
+  "name": "Aurora Gate",
+  "goal": {
+    "type": "perfects",
+    "target": 10
+  },
+  "stars": [
+    10,
+    12,
+    15
+  ],
+  "modifiers": {
+    "wind": 0.18
+  }
+}

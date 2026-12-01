@@ -1,0 +1,13 @@
+{
+  "id": 23,
+  "name": "Sky Latch",
+  "goal": {
+    "type": "height",
+    "target": 24
+  },
+  "stars": [
+    0,
+    7,
+    13
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": 8,
+  "name": "Narrow Dawn",
+  "goal": {
+    "type": "height",
+    "target": 13
+  },
+  "stars": [
+    0,
+    4,
+    8
+  ],
+  "modifiers": {
+    "startSize": 0.7
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": 56,
+  "name": "Plasma Ridge",
+  "goal": {
+    "type": "height",
+    "target": 47
+  },
+  "stars": [
+    0,
+    14,
+    25
+  ],
+  "modifiers": {
+    "wind": 0.1
+  }
+}

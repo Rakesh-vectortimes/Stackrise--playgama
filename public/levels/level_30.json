@@ -1,0 +1,13 @@
+{
+  "id": 30,
+  "name": "Storm Shelf",
+  "goal": {
+    "type": "height",
+    "target": 25
+  },
+  "stars": [
+    0,
+    8,
+    15
+  ]
+}

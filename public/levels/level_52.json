@@ -1,0 +1,16 @@
+{
+  "id": 52,
+  "name": "Rush Window",
+  "goal": {
+    "type": "height",
+    "target": 14
+  },
+  "stars": [
+    0,
+    4,
+    9
+  ],
+  "modifiers": {
+    "timeLimit": 45
+  }
+}

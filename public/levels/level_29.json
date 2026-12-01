@@ -1,0 +1,13 @@
+{
+  "id": 29,
+  "name": "Blue Spire",
+  "goal": {
+    "type": "height",
+    "target": 28
+  },
+  "stars": [
+    0,
+    8,
+    15
+  ]
+}

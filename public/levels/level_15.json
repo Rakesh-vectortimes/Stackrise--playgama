@@ -1,0 +1,13 @@
+{
+  "id": 15,
+  "name": "Glow Spur",
+  "goal": {
+    "type": "height",
+    "target": 18
+  },
+  "stars": [
+    0,
+    5,
+    9
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 12,
+  "name": "Fifteen High",
+  "goal": {
+    "type": "height",
+    "target": 16
+  },
+  "stars": [
+    0,
+    4,
+    8
+  ]
+}

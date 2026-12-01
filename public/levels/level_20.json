@@ -1,0 +1,13 @@
+{
+  "id": 20,
+  "name": "Ridge 20",
+  "goal": {
+    "type": "height",
+    "target": 20
+  },
+  "stars": [
+    0,
+    7,
+    12
+  ]
+}

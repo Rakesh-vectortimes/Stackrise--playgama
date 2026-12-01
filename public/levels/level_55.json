@@ -1,0 +1,16 @@
+{
+  "id": 55,
+  "name": "Sky 45",
+  "goal": {
+    "type": "height",
+    "target": 46
+  },
+  "stars": [
+    0,
+    13,
+    25
+  ],
+  "modifiers": {
+    "startSize": 0.6
+  }
+}

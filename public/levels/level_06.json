@@ -1,0 +1,13 @@
+{
+  "id": 6,
+  "name": "Amber Rise",
+  "goal": {
+    "type": "perfects",
+    "target": 3
+  },
+  "stars": [
+    3,
+    5,
+    8
+  ]
+}

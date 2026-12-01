@@ -1,0 +1,16 @@
+{
+  "id": 25,
+  "name": "Tight Glass",
+  "goal": {
+    "type": "height",
+    "target": 17
+  },
+  "stars": [
+    0,
+    4,
+    8
+  ],
+  "modifiers": {
+    "startSize": 0.55
+  }
+}

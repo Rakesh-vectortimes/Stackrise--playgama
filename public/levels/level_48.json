@@ -1,0 +1,13 @@
+{
+  "id": 48,
+  "name": "Mirror Cut",
+  "goal": {
+    "type": "perfects",
+    "target": 8
+  },
+  "stars": [
+    8,
+    10,
+    13
+  ]
+}

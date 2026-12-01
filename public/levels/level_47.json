@@ -1,0 +1,17 @@
+{
+  "id": 47,
+  "name": "Turbo Lift",
+  "goal": {
+    "type": "height",
+    "target": 18
+  },
+  "stars": [
+    0,
+    5,
+    10
+  ],
+  "modifiers": {
+    "speedBurstAt": 8,
+    "speedMult": 2
+  }
+}

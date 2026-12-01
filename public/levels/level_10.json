@@ -1,0 +1,13 @@
+{
+  "id": 10,
+  "name": "Sunledge",
+  "goal": {
+    "type": "height",
+    "target": 15
+  },
+  "stars": [
+    0,
+    5,
+    9
+  ]
+}

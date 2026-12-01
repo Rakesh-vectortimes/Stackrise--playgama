@@ -1,0 +1,13 @@
+{
+  "id": 1,
+  "name": "Isle Spark",
+  "goal": {
+    "type": "height",
+    "target": 6
+  },
+  "stars": [
+    0,
+    2,
+    4
+  ]
+}

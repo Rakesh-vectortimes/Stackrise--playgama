@@ -1,0 +1,13 @@
+{
+  "id": 45,
+  "name": "Crown 35",
+  "goal": {
+    "type": "perfects",
+    "target": 7
+  },
+  "stars": [
+    7,
+    9,
+    12
+  ]
+}

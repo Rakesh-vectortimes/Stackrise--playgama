@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="./favicon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#1a2740" />
+    <link rel="stylesheet" href="./style.css">
+    <title>Stackrise: Sky Tower</title>
+    <script src="./playgama-bridge.js"></script>
+    <!-- Inline init ONLY: initialize + game_ready. Never build URLs here (__patch__). -->
+    <script>
+        window.__bridgeReady = bridge.initialize().then(function () {
+            if (!window.__gameReadySent) {
+                window.__gameReadySent = true;
+                bridge.platform.sendMessage('game_ready');
+                console.log('[bridge] game_ready sent', bridge.platform.id);
+            }
+        }).catch(function (e) {
+            console.error('[bridge] init failed', e);
+        });
+    </script>
+</head>
+<body>
+    <div id="boot">Loading…</div>
+    <div id="app">
+        <div id="game-container"></div>
+    </div>
+    <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

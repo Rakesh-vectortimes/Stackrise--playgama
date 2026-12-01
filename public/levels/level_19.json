@@ -1,0 +1,13 @@
+{
+  "id": 19,
+  "name": "Combo Warmup",
+  "goal": {
+    "type": "combo",
+    "target": 5
+  },
+  "stars": [
+    5,
+    7,
+    9
+  ]
+}

@@ -1,0 +1,846 @@
+{
+  "levels": [
+    {
+      "id": 1,
+      "name": "Isle Spark",
+      "goal": {
+        "type": "height",
+        "target": 6
+      },
+      "stars": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 2,
+      "name": "First Lift",
+      "goal": {
+        "type": "height",
+        "target": 7
+      },
+      "stars": [
+        0,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Cloud Step",
+      "goal": {
+        "type": "height",
+        "target": 8
+      },
+      "stars": [
+        0,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Warm Draft",
+      "goal": {
+        "type": "height",
+        "target": 9
+      },
+      "stars": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Soft Shelf",
+      "goal": {
+        "type": "height",
+        "target": 10
+      },
+      "stars": [
+        0,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Amber Rise",
+      "goal": {
+        "type": "perfects",
+        "target": 3
+      },
+      "stars": [
+        3,
+        5,
+        8
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Twin Perfect",
+      "goal": {
+        "type": "height",
+        "target": 12
+      },
+      "stars": [
+        0,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Narrow Dawn",
+      "goal": {
+        "type": "height",
+        "target": 13
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ],
+      "modifiers": {
+        "startSize": 0.7
+      }
+    },
+    {
+      "id": 9,
+      "name": "Breeze Cut",
+      "goal": {
+        "type": "height",
+        "target": 12
+      },
+      "stars": [
+        0,
+        3,
+        7
+      ],
+      "modifiers": {
+        "wind": 0.28
+      }
+    },
+    {
+      "id": 10,
+      "name": "Sunledge",
+      "goal": {
+        "type": "height",
+        "target": 15
+      },
+      "stars": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Coral Stack",
+      "goal": {
+        "type": "height",
+        "target": 15
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Fifteen High",
+      "goal": {
+        "type": "height",
+        "target": 16
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Pink Drift",
+      "goal": {
+        "type": "height",
+        "target": 17
+      },
+      "stars": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Steady Hand",
+      "goal": {
+        "type": "height",
+        "target": 17
+      },
+      "stars": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Glow Spur",
+      "goal": {
+        "type": "height",
+        "target": 18
+      },
+      "stars": [
+        0,
+        5,
+        9
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Violet Mile",
+      "goal": {
+        "type": "height",
+        "target": 19
+      },
+      "stars": [
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Windy Fifteen",
+      "goal": {
+        "type": "height",
+        "target": 14
+      },
+      "stars": [
+        0,
+        3,
+        7
+      ],
+      "modifiers": {
+        "wind": 0.2
+      }
+    },
+    {
+      "id": 18,
+      "name": "Crystal Tip",
+      "goal": {
+        "type": "height",
+        "target": 20
+      },
+      "stars": [
+        0,
+        6,
+        11
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Combo Warmup",
+      "goal": {
+        "type": "combo",
+        "target": 5
+      },
+      "stars": [
+        5,
+        7,
+        9
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Ridge 20",
+      "goal": {
+        "type": "height",
+        "target": 20
+      },
+      "stars": [
+        0,
+        7,
+        12
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Ember Needle",
+      "goal": {
+        "type": "height",
+        "target": 22
+      },
+      "stars": [
+        0,
+        6,
+        12
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Moving Pier",
+      "goal": {
+        "type": "height",
+        "target": 15
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ],
+      "modifiers": {
+        "movingBase": true
+      }
+    },
+    {
+      "id": 23,
+      "name": "Sky Latch",
+      "goal": {
+        "type": "height",
+        "target": 24
+      },
+      "stars": [
+        0,
+        7,
+        13
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Dusk Ladder",
+      "goal": {
+        "type": "height",
+        "target": 24
+      },
+      "stars": [
+        0,
+        7,
+        13
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Tight Glass",
+      "goal": {
+        "type": "height",
+        "target": 17
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ],
+      "modifiers": {
+        "startSize": 0.55
+      }
+    },
+    {
+      "id": 26,
+      "name": "Gale Practice",
+      "goal": {
+        "type": "height",
+        "target": 16
+      },
+      "stars": [
+        0,
+        3,
+        7
+      ],
+      "modifiers": {
+        "wind": 0.16
+      }
+    },
+    {
+      "id": 27,
+      "name": "Night Rung",
+      "goal": {
+        "type": "height",
+        "target": 26
+      },
+      "stars": [
+        0,
+        7,
+        14
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Score Chase",
+      "goal": {
+        "type": "score",
+        "target": 40
+      },
+      "stars": [
+        40,
+        55,
+        70
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Blue Spire",
+      "goal": {
+        "type": "height",
+        "target": 28
+      },
+      "stars": [
+        0,
+        8,
+        15
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Storm Shelf",
+      "goal": {
+        "type": "height",
+        "target": 25
+      },
+      "stars": [
+        0,
+        8,
+        15
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Star Steps",
+      "goal": {
+        "type": "height",
+        "target": 29
+      },
+      "stars": [
+        0,
+        8,
+        15
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Thin Horizon",
+      "goal": {
+        "type": "height",
+        "target": 18
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ],
+      "modifiers": {
+        "startSize": 0.45
+      }
+    },
+    {
+      "id": 33,
+      "name": "Burst Climb",
+      "goal": {
+        "type": "height",
+        "target": 18
+      },
+      "stars": [
+        0,
+        5,
+        10
+      ],
+      "modifiers": {
+        "speedBurstAt": 8,
+        "speedMult": 2
+      }
+    },
+    {
+      "id": 34,
+      "name": "Orbit Edge",
+      "goal": {
+        "type": "height",
+        "target": 31
+      },
+      "stars": [
+        0,
+        9,
+        17
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Quiet 25",
+      "goal": {
+        "type": "height",
+        "target": 32
+      },
+      "stars": [
+        0,
+        9,
+        17
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Nebula Notch",
+      "goal": {
+        "type": "height",
+        "target": 33
+      },
+      "stars": [
+        0,
+        9,
+        18
+      ],
+      "modifiers": {
+        "wind": 0.12000000000000001
+      }
+    },
+    {
+      "id": 37,
+      "name": "Timed Ascent",
+      "goal": {
+        "type": "height",
+        "target": 14
+      },
+      "stars": [
+        0,
+        4,
+        9
+      ],
+      "modifiers": {
+        "timeLimit": 55
+      }
+    },
+    {
+      "id": 38,
+      "name": "Silver Comb",
+      "goal": {
+        "type": "combo",
+        "target": 8
+      },
+      "stars": [
+        8,
+        10,
+        12
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Drifting Base",
+      "goal": {
+        "type": "height",
+        "target": 15
+      },
+      "stars": [
+        0,
+        4,
+        8
+      ],
+      "modifiers": {
+        "movingBase": true
+      }
+    },
+    {
+      "id": 40,
+      "name": "High 30",
+      "goal": {
+        "type": "height",
+        "target": 30
+      },
+      "stars": [
+        0,
+        10,
+        18
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Pulse Tower",
+      "goal": {
+        "type": "height",
+        "target": 36
+      },
+      "stars": [
+        0,
+        10,
+        19
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Frost Pane",
+      "goal": {
+        "type": "height",
+        "target": 20
+      },
+      "stars": [
+        0,
+        3,
+        7
+      ],
+      "modifiers": {
+        "wind": 0.2
+      }
+    },
+    {
+      "id": 43,
+      "name": "Double Gale",
+      "goal": {
+        "type": "height",
+        "target": 38
+      },
+      "stars": [
+        0,
+        11,
+        20
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Shard Ladder",
+      "goal": {
+        "type": "height",
+        "target": 38
+      },
+      "stars": [
+        0,
+        11,
+        20
+      ],
+      "modifiers": {
+        "wind": 0.14
+      }
+    },
+    {
+      "id": 45,
+      "name": "Crown 35",
+      "goal": {
+        "type": "perfects",
+        "target": 7
+      },
+      "stars": [
+        7,
+        9,
+        12
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Void Warmup",
+      "goal": {
+        "type": "height",
+        "target": 40
+      },
+      "stars": [
+        0,
+        12,
+        22
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Turbo Lift",
+      "goal": {
+        "type": "height",
+        "target": 18
+      },
+      "stars": [
+        0,
+        5,
+        10
+      ],
+      "modifiers": {
+        "speedBurstAt": 8,
+        "speedMult": 2
+      }
+    },
+    {
+      "id": 48,
+      "name": "Mirror Cut",
+      "goal": {
+        "type": "perfects",
+        "target": 8
+      },
+      "stars": [
+        8,
+        10,
+        13
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Last Light",
+      "goal": {
+        "type": "height",
+        "target": 42
+      },
+      "stars": [
+        0,
+        12,
+        23
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Summit 40",
+      "goal": {
+        "type": "height",
+        "target": 35
+      },
+      "stars": [
+        0,
+        12,
+        21
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Ion Needle",
+      "goal": {
+        "type": "perfects",
+        "target": 9
+      },
+      "stars": [
+        9,
+        11,
+        14
+      ],
+      "modifiers": {
+        "wind": 0.18
+      }
+    },
+    {
+      "id": 52,
+      "name": "Rush Window",
+      "goal": {
+        "type": "height",
+        "target": 14
+      },
+      "stars": [
+        0,
+        4,
+        9
+      ],
+      "modifiers": {
+        "timeLimit": 45
+      }
+    },
+    {
+      "id": 53,
+      "name": "Deep Stack",
+      "goal": {
+        "type": "height",
+        "target": 45
+      },
+      "stars": [
+        0,
+        13,
+        24
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Aurora Gate",
+      "goal": {
+        "type": "perfects",
+        "target": 10
+      },
+      "stars": [
+        10,
+        12,
+        15
+      ],
+      "modifiers": {
+        "wind": 0.18
+      }
+    },
+    {
+      "id": 55,
+      "name": "Sky 45",
+      "goal": {
+        "type": "height",
+        "target": 46
+      },
+      "stars": [
+        0,
+        13,
+        25
+      ],
+      "modifiers": {
+        "startSize": 0.6
+      }
+    },
+    {
+      "id": 56,
+      "name": "Plasma Ridge",
+      "goal": {
+        "type": "height",
+        "target": 47
+      },
+      "stars": [
+        0,
+        14,
+        25
+      ],
+      "modifiers": {
+        "wind": 0.1
+      }
+    },
+    {
+      "id": 57,
+      "name": "Hyper Breeze",
+      "goal": {
+        "type": "height",
+        "target": 24
+      },
+      "stars": [
+        0,
+        3,
+        7
+      ],
+      "modifiers": {
+        "wind": 0.2
+      }
+    },
+    {
+      "id": 58,
+      "name": "Final Shelf",
+      "goal": {
+        "type": "height",
+        "target": 48
+      },
+      "stars": [
+        0,
+        14,
+        26
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Orbit Crown",
+      "goal": {
+        "type": "height",
+        "target": 49
+      },
+      "stars": [
+        0,
+        14,
+        26
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Apex 50",
+      "goal": {
+        "type": "height",
+        "target": 40
+      },
+      "stars": [
+        0,
+        14,
+        24
+      ]
+    }
+  ]
+}

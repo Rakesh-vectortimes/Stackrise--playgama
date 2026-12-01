@@ -1,0 +1,13 @@
+{
+  "id": 13,
+  "name": "Pink Drift",
+  "goal": {
+    "type": "height",
+    "target": 17
+  },
+  "stars": [
+    0,
+    5,
+    9
+  ]
+}

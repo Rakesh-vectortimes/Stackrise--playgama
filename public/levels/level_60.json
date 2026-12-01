@@ -1,0 +1,13 @@
+{
+  "id": 60,
+  "name": "Apex 50",
+  "goal": {
+    "type": "height",
+    "target": 40
+  },
+  "stars": [
+    0,
+    14,
+    24
+  ]
+}

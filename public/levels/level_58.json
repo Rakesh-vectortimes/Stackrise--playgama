@@ -1,0 +1,13 @@
+{
+  "id": 58,
+  "name": "Final Shelf",
+  "goal": {
+    "type": "height",
+    "target": 48
+  },
+  "stars": [
+    0,
+    14,
+    26
+  ]
+}

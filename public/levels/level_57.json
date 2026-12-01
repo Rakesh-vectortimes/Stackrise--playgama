@@ -1,0 +1,16 @@
+{
+  "id": 57,
+  "name": "Hyper Breeze",
+  "goal": {
+    "type": "height",
+    "target": 24
+  },
+  "stars": [
+    0,
+    3,
+    7
+  ],
+  "modifiers": {
+    "wind": 0.2
+  }
+}

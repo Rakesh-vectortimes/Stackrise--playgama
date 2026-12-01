@@ -1,0 +1,87 @@
+---
+description: Playgama Bridge integration and packaging rules (Phaser + Vite). Every rule comes from a real upload failure — do not simplify.
+alwaysApply: true
+---
+
+# Playgama Bridge integration and packaging (Phaser + Vite)
+
+Follow these rules EXACTLY. Every rule comes from a real Playgama upload failure. Do not "simplify" any of them.
+
+## Failure → rule map
+
+| What went wrong | The rule that prevents it |
+|---|---|
+| "Never reported ready" | `game_ready` is sent from an inline script straight after `initialize()` |
+| "Bridge never initialized" | The SDK file is inside the zip, and the game uses classic scripts only (no module scripts or `crossorigin`) |
+| Stuck on "Loading..." in the sandbox | Inline scripts never build URLs (the `__patch__` problem), and startup gives up waiting after 3 seconds |
+| Every file in a subfolder returned 404 | The zip is made with `tar` instead of `Compress-Archive` and is checked for backslashes and `./` |
+| Bugs that only showed up on Playgama | Tests serve the game from a subfolder, with the CDN blocked, storage failing, inside a sandboxed iframe, and with the `__patch__` folder |
+
+## 1. SDK file and loading
+
+- Put the Bridge JS SDK (v2.4.1 or current stable) in `public/playgama-bridge.js` so it ends up at the zip root. Do NOT load it only from the CDN.
+- `public/playgama-bridge-config.json` at the zip root. It must NOT contain `forciblySetPlatformId` or `"sendAnalyticsEvents": false`. Set `advertisement.minimumDelayBetweenInterstitial` to 60.
+
+## 2. index.html structure (built `dist/index.html` must match)
+
+```html
+<head>
+  ...meta/viewport/styles...
+  <script src="./playgama-bridge.js"></script>
+  <script>
+    window.__bridgeReady = bridge.initialize().then(function () {
+      if (!window.__gameReadySent) {
+        window.__gameReadySent = true;
+        bridge.platform.sendMessage('game_ready');
+        console.log('[bridge] game_ready sent', bridge.platform.id);
+      }
+    }).catch(function (e) { console.error('[bridge] init failed', e); });
+  </script>
+</head>
+<body>
+  ...
+  <script src="./assets/index-[hash].js"></script>
+</body>
+```
+
+- The inline script ONLY calls initialize + game_ready. It must NOT load files, build URLs, or use `document.currentScript`.
+- The game bundle is a **classic script**: NO `type="module"`, NO `crossorigin`, NO `<link rel="modulepreload">`.
+- Vite: `base: './'`, `build.rollupOptions.output.format = 'iife'`, `inlineDynamicImports: true`, no code splitting. Post-process `dist/index.html` to strip `type="module"`, `crossorigin`, modulepreload, and move the bundle tag to the end of `<body>`.
+
+## 3. Game startup (in the bundle)
+
+- `await Promise.race([window.__bridgeReady, timeout(3000)])`, then boot Phaser. NEVER call `bridge.initialize()` a second time.
+- If `window.bridge` is missing, `console.error('[bridge] SDK missing')` and still start the game.
+- Boot must never hang on "Loading…". Wrap boot in try/catch and log `console.error('[boot]', e)`.
+
+## 4. Paths
+
+- Every asset/level/audio/font path is relative (`./assets/...`, `levels/...`). No leading `/`.
+
+## 5. Storage
+
+- Use `bridge.storage.get/set` with a localStorage fallback. Wrap EVERY storage call in try/catch. 3 s timeout on storage reads during startup.
+
+## 6. Ads and platform events
+
+- Interstitial: `showInterstitial()` at natural breaks. No custom frequency counters.
+- Rewarded: show button only if `isRewardedSupported`. Grant only on state `rewarded`. Don't chain interstitial after rewarded on the same break.
+- Pause + mute while interstitial/rewarded is `loading`/`opened`, on pause/audio platform events, and when the tab is hidden.
+- No other ad SDKs, no external/store/"more games"/social links.
+
+## 7. Packaging (`npm run zip`)
+
+- Zip with bsdtar: `tar -a -c -f "<OUTPUT>.zip" -C dist *` (or explicit children). NEVER `Compress-Archive`.
+- FAIL if any entry contains `\`, starts with `./`, or `index.html` is not at the top level. Target under 5 MB.
+
+## 8. Verification (`npm run verify`)
+
+Build-output checks on `dist/` plus Playwright serving the unzipped zip from `/game/` under: normal, sandbox query, CDN blocked, localStorage throwing, sandboxed iframe, and `__patch__` folder. Each must: zero console errors, zero 404s (where applicable), `game_ready` exactly once within 3 s, menu visible, gameplay starts. Ad mocks pause/mute; progress survives reload; rewarded grants only on `rewarded`.
+
+## 9. Upload checklist (print at end of verify)
+
+1. Delete old build → upload new zip → wait ~5 min → refresh.
+2. "never reported ready" → section 2. "Bridge never initialized" → sections 1–2.
+3. Sandbox → hard-reload → `game_ready sent playgama_sandbox`, no 404s.
+4. Test ads on a real phone on the sandbox link.
+5. Don't farm the live sandbox link yourself.

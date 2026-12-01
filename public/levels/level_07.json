@@ -1,0 +1,13 @@
+{
+  "id": 7,
+  "name": "Twin Perfect",
+  "goal": {
+    "type": "height",
+    "target": 12
+  },
+  "stars": [
+    0,
+    3,
+    6
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 53,
+  "name": "Deep Stack",
+  "goal": {
+    "type": "height",
+    "target": 45
+  },
+  "stars": [
+    0,
+    13,
+    24
+  ]
+}

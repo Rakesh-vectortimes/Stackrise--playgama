@@ -1,0 +1,13 @@
+{
+  "id": 21,
+  "name": "Ember Needle",
+  "goal": {
+    "type": "height",
+    "target": 22
+  },
+  "stars": [
+    0,
+    6,
+    12
+  ]
+}

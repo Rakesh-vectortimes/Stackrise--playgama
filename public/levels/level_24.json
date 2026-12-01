@@ -1,0 +1,13 @@
+{
+  "id": 24,
+  "name": "Dusk Ladder",
+  "goal": {
+    "type": "height",
+    "target": 24
+  },
+  "stars": [
+    0,
+    7,
+    13
+  ]
+}

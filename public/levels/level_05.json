@@ -1,0 +1,13 @@
+{
+  "id": 5,
+  "name": "Soft Shelf",
+  "goal": {
+    "type": "height",
+    "target": 10
+  },
+  "stars": [
+    0,
+    4,
+    7
+  ]
+}

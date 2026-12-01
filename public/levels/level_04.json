@@ -1,0 +1,13 @@
+{
+  "id": 4,
+  "name": "Warm Draft",
+  "goal": {
+    "type": "height",
+    "target": 9
+  },
+  "stars": [
+    0,
+    3,
+    6
+  ]
+}

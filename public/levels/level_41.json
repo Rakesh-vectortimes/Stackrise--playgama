@@ -1,0 +1,13 @@
+{
+  "id": 41,
+  "name": "Pulse Tower",
+  "goal": {
+    "type": "height",
+    "target": 36
+  },
+  "stars": [
+    0,
+    10,
+    19
+  ]
+}

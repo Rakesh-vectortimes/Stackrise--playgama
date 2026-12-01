@@ -1,0 +1,13 @@
+{
+  "id": 27,
+  "name": "Night Rung",
+  "goal": {
+    "type": "height",
+    "target": 26
+  },
+  "stars": [
+    0,
+    7,
+    14
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 18,
+  "name": "Crystal Tip",
+  "goal": {
+    "type": "height",
+    "target": 20
+  },
+  "stars": [
+    0,
+    6,
+    11
+  ]
+}

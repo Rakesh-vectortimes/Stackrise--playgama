@@ -1,0 +1,13 @@
+{
+  "id": 16,
+  "name": "Violet Mile",
+  "goal": {
+    "type": "height",
+    "target": 19
+  },
+  "stars": [
+    0,
+    5,
+    10
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": 31,
+  "name": "Star Steps",
+  "goal": {
+    "type": "height",
+    "target": 29
+  },
+  "stars": [
+    0,
+    8,
+    15
+  ]
+}
